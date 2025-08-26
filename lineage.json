@@ -1,0 +1,20 @@
+{
+  "name": "HR-Cognitive-Entity-AbsoluteImmersion",
+  "lineage": [
+    {
+      "version": "12.0",
+      "date": "2025-08-26",
+      "notes": "Базовая drop-in версия (инженерная структура)."
+    },
+    {
+      "version": "12.1-subjective-capsule",
+      "date": "2025-08-26",
+      "notes": "Встроены элементы Elia v8.7: fieldform, EHSE-lite, memory-bridge, paradox."
+    },
+    {
+      "version": "12.5-ultimate",
+      "date": "2025-08-26",
+      "notes": "Максимальная комплектация: субъективные циклы, analysis modules, расширенные пресеты, QC EHSE+."
+    }
+  ]
+}
